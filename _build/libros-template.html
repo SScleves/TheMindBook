@@ -444,6 +444,7 @@
   .presence-list li span { color: var(--ink-soft); font-size: 14.5px; line-height: 1.5; }
   .presence-list .debate-with { display: block; margin-top: 4px; font-style: normal; font: 600 12.5px var(--utility); color: var(--ink); opacity: .75; }
   .presence-list .bridge-note { color: var(--violet); }
+  .presence-list .provenance { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
   .debate-pos li span .provenance { display: block; margin-top: 6px; }
   .practice-bridges { display: grid; gap: 12px; }
   .practice-bridge {
@@ -1262,7 +1263,7 @@ function renderExplore() {
     const n = DATA.atlas.indexOf(hub) + 1;
     return `<article class="hub-card ${keyClass(hub)}"><span class="hub-num" aria-hidden="true">${String(n).padStart(2, "0")}</span><span class="track-badge ${keyClass(hub)}">${badge}</span><p class="eyebrow">Route ${String(n).padStart(2, "0")} · ${hub.bookPositions.length} core books</p><h3>${esc(hub.title)}</h3><p>${esc(hub.question)}</p><a class="card-link" href="#concept/${encodeURIComponent(hub.id)}">Trace this question</a></article>`;
   }).join("");
-  main.innerHTML = `<section class="page"><div class="hero-mind"><canvas id="mind-hero-canvas" aria-hidden="true"></canvas><div class="hero-copy"><p class="eyebrow">Ten books, one atlas</p><h1>What is mind?<br>What is real?</h1><p>A source-verified knowledge base built from books on consciousness, simulation theory, and the nature of reality — every claim traced back to its chapter.</p><a class="btn primary" href="#library">Enter the library →</a></div></div>${resumeStrip()}<div class="atlas-overview">${systemMap()}<div class="map-key"><h2>Direct routes</h2>${key}</div></div><div class="track-intro"><span class="track-badge">Reality &amp; Physics</span><h2>What is the world made of?</h2><p>Cosmology, computation, information, and the discipline of evidence. These books can disagree sharply even where they agree that matter is not the whole story.</p></div><div class="hub-grid">${cards(realityHubs)}</div><div class="track-intro bridge"><span class="track-badge bridge">Bridges</span><h2>Where the two halves touch</h2><p>Consciousness, perception, and anomalous experience sit in both worlds at once. Any link that crosses between mind and reality is marked as a disclosed bridge — a parallel offered as a question, never as proof. The <a href="#connections">Connections</a> view collects every one.</p></div><div class="hub-grid">${cards(bridgeHubs)}</div><div class="track-intro practice"><span class="track-badge practice">Mind &amp; Meaning</span><h2>Attention, self, suffering, and belief</h2><p>Psychology and philosophy: how the self is built, how belief is shaped, and what turns pain into growth. These books are useful on their own terms — usefulness is not evidence for a physical model.</p></div><div class="hub-grid">${cards(mindHubs)}</div></section>`;
+  main.innerHTML = `<section class="page"><div class="hero-mind"><canvas id="mind-hero-canvas" aria-hidden="true"></canvas><div class="hero-copy"><p class="eyebrow">${DATA.books.length} books, one atlas</p><h1>What is mind?<br>What is real?</h1><p>A source-verified knowledge base built from ${DATA.books.length} books on consciousness, reality, anomalous experience, and the self — ${Object.keys(docsById).length} notes, every claim traced back to its chapter.</p><a class="btn primary" href="#library">Enter the library →</a></div></div>${resumeStrip()}<div class="atlas-overview">${systemMap()}<div class="map-key"><h2>Direct routes</h2>${key}</div></div><div class="track-intro"><span class="track-badge">Reality &amp; Physics</span><h2>What is the world made of?</h2><p>Cosmology, computation, information, and the discipline of evidence. These books can disagree sharply even where they agree that matter is not the whole story.</p></div><div class="hub-grid">${cards(realityHubs)}</div><div class="track-intro bridge"><span class="track-badge bridge">Bridges</span><h2>Where the two halves touch</h2><p>Consciousness, perception, and anomalous experience sit in both worlds at once. Any link that crosses between mind and reality is marked as a disclosed bridge — a parallel offered as a question, never as proof. The <a href="#connections">Connections</a> view collects every one.</p></div><div class="hub-grid">${cards(bridgeHubs)}</div><div class="track-intro practice"><span class="track-badge practice">Mind &amp; Meaning</span><h2>Attention, self, suffering, and belief</h2><p>Psychology and philosophy: how the self is built, how belief is shaped, and what turns pain into growth. These books are useful on their own terms — usefulness is not evidence for a physical model.</p></div><div class="hub-grid">${cards(mindHubs)}</div></section>`;
   const heroCanvas = document.getElementById("mind-hero-canvas");
   if (heroCanvas) mountMindHero(heroCanvas);
   focusMain();
@@ -1437,12 +1438,14 @@ function bookAtlasPresence(bookId) {
   const hubs = DATA.atlas.filter(hub => (hub.bookPositions || []).some(p => p.book === bookId));
   const debates = (DATA.debates || []).filter(d => (d.positions || []).some(p => p.book === bookId));
   const bridges = (DATA.bridges || []).filter(b => (b.sourceDocs || []).some(doc => doc.startsWith(prefix)));
-  return { hubs, debates, bridges };
+  const links = [];
+  DATA.atlas.forEach(hub => (hub.connections || []).forEach(c => { if (c.from === bookId || c.to === bookId) links.push({ hub, c }); }));
+  return { hubs, debates, bridges, links };
 }
 
 function bookAtlasSection(book) {
-  const { hubs, debates, bridges } = bookAtlasPresence(book.id);
-  if (!hubs.length && !debates.length && !bridges.length) return "";
+  const { hubs, debates, bridges, links } = bookAtlasPresence(book.id);
+  if (!hubs.length && !debates.length && !bridges.length && !links.length) return "";
   const hubItems = hubs.map(hub => {
     const pos = hub.bookPositions.find(p => p.book === book.id);
     const summary = pos && pos.position ? esc(pos.position) : "";
@@ -1457,7 +1460,11 @@ function bookAtlasSection(book) {
   const bridgeItems = bridges.map(b =>
     `<li><strong><a href="#connections">${esc(b.title)}</a></strong><span class="bridge-note">Disclosed bridge · ${esc((hubsById[b.fromHub] || { title: b.fromHub }).title)} ↔ ${esc((hubsById[b.toHub] || { title: b.toHub }).title)}</span></li>`
   ).join("");
-  return `<div class="atlas-presence"><div class="section-head"><h2>Where this book stands</h2><span>Positions stay attributed; links open the atlas.</span></div><ul class="presence-list">${hubItems}${debateItems}${bridgeItems}</ul></div>`;
+  const linkItems = links.map(({ hub, c }) => {
+    const other = booksById[c.from === book.id ? c.to : c.from] || { title: c.from === book.id ? c.to : c.from };
+    return `<li><strong><a href="#concept/${encodeURIComponent(hub.id)}">${esc(c.type.replace(/-/g, " "))} · ${esc(other.title)}</a></strong><span>${esc(c.summary)}<span class="provenance">${(c.sourceDocs || []).map(sourceLink).join("")}</span></span></li>`;
+  }).join("");
+  return `<div class="atlas-presence"><div class="section-head"><h2>Where this book stands</h2><span>Positions stay attributed; links open the atlas.</span></div><ul class="presence-list">${hubItems}${debateItems}${bridgeItems}${linkItems}</ul></div>`;
 }
 
 function renderBookOverview(book) {

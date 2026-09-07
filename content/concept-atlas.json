@@ -70,6 +70,18 @@
           "notes/simulation-hypothesis/06-the-simulation-point-ancestor-simulations-and-beyond.md",
           "notes/my-big-toe/55-an-operational-model-of-consciousness-si.md"
         ]
+      },
+      {
+        "from": "simulation-hypothesis",
+        "to": "tibetan-book-of-the-dead",
+        "type": "direct-citation",
+        "summary": "Virk names the Bardo Thodol as a text that prepares for the death transition and contrasts Eastern attention to transitions with Western heaven and hell, then maps rebirth and karma onto respawns and quests. The liturgy supports the first point and not the second: it is an officiant's script whose whole instruction is recognition at the moment of death, and it describes no mechanism a game engine would implement. The citation is Virk's, made to serve his analogy.",
+        "sourceDocs": [
+          "notes/simulation-hypothesis/10-spirits-in-an-illusory-video-game-like-dream-world.md",
+          "notes/simulation-hypothesis/11-multiple-lives-and-karma-as-quests-in-video-games.md",
+          "notes/tibetan-book-of-the-dead/08-book1-chikhai-clear-light.md",
+          "notes/tibetan-book-of-the-dead/12-book2-process-of-rebirth.md"
+        ]
       }
     ],
     "practiceBridges": [
@@ -750,6 +762,51 @@
           "notes/ufos-the-psychic-solution/03-memorandum-for-archives.md",
           "notes/american-cosmic/06-the-material-code.md"
         ]
+      },
+      {
+        "from": "holographic-universe",
+        "to": "tibetan-book-of-the-dead",
+        "type": "direct-citation",
+        "summary": "Talbot names the Tibetan Book of the Dead among his historical near-death accounts and says the life review appears in it. The citation is his reading, not the text's: the translated liturgy presents its visions as the hearer's own thought-forms to be recognized, not as a report of a journey, and the dating Talbot gives it is his own. Read this as one modern synthesis enlisting the text, and check it against the liturgy's stated purpose.",
+        "sourceDocs": [
+          "notes/holographic-universe/08-traveling-in-the-superhologram.md",
+          "notes/tibetan-book-of-the-dead/11-book2-after-death-world.md",
+          "notes/tibetan-book-of-the-dead/09-book1-peaceful-deities.md"
+        ]
+      },
+      {
+        "from": "holographic-universe",
+        "to": "egyptian-book-of-the-dead",
+        "type": "tension",
+        "summary": "Talbot cites the Egyptian Book of the Dead as a historical near-death account and says the life review appears in it. The Egyptian notes carry no life review: what the judgment chapter records is a recited series of denials and the naming of gods and door-parts, with no narrated retrospect of a life. The direction of the link is Talbot to the corpus, and the corpus does not return it.",
+        "sourceDocs": [
+          "notes/holographic-universe/08-traveling-in-the-superhologram.md",
+          "notes/egyptian-book-of-the-dead/04-the-judgment-of-osiris.md",
+          "notes/egyptian-book-of-the-dead/11-passage-and-the-gates.md"
+        ]
+      },
+      {
+        "from": "sekret-machines-gods",
+        "to": "tibetan-book-of-the-dead",
+        "type": "direct-citation",
+        "summary": "DeLonge and Levenda use the Bardo Thodol as a comparative death text, describing monks guiding a dead lama through six intermediate consciousness states toward reincarnation and setting it beside Egyptian after-death instruction. The description does not match the volume: its own Root Verses name six bardos of which three, birth, dream and dhyana, are states of embodied life, so the six are not all stages after death. The Egyptian comparison is theirs, made in one direction.",
+        "sourceDocs": [
+          "notes/sekret-machines-gods/09-let-us-now-raise-famous-men.md",
+          "notes/tibetan-book-of-the-dead/13-appendix-root-verses-and-prayers.md",
+          "notes/tibetan-book-of-the-dead/12-book2-process-of-rebirth.md"
+        ]
+      },
+      {
+        "from": "ufos-the-psychic-solution",
+        "to": "tibetan-book-of-the-dead",
+        "type": "shared-source",
+        "summary": "The shared source is the editor, not the liturgy. Vallee credits Evans-Wentz's unpublished notes on the Little People and his Fairy-Faith in Celtic Countries, and adopts his reading of the Guadalupe apparition as the Aztec goddess Tonantzin in Christian dress; the Tibetan volume's editor cross-refers the same Fairy-Faith in his own notes. Nothing in Vallee's use touches the bardo teachings, and the move he borrows, an older religion showing through a Christian surface, is the same one Evans-Wentz makes in the Addenda's Chaldon comparison.",
+        "sourceDocs": [
+          "notes/ufos-the-psychic-solution/07-a-morphology-of-miracles.md",
+          "notes/tibetan-book-of-the-dead/00-prefaces.md",
+          "notes/tibetan-book-of-the-dead/12-book2-process-of-rebirth.md",
+          "notes/tibetan-book-of-the-dead/14-addenda.md"
+        ]
       }
     ],
     "practiceBridges": [],
@@ -988,6 +1045,16 @@
         "sourceDocs": [
           "notes/ufos-the-psychic-solution/09-the-control-system.md",
           "notes/messengers-of-deception/11-the-stratagem-theories.md"
+        ]
+      },
+      {
+        "from": "messengers-of-deception",
+        "to": "american-cosmic",
+        "type": "direct-citation",
+        "summary": "Pasulka quotes Vallee's statement to the United Nations' special political committee, that the belief in space visitors is independent of the physical reality of the UFO phenomenon, and adopts it as her methodological cornerstone; Messengers of Deception prints that statement as its appendix. Influence runs Vallee to Pasulka only. The two books date the address differently, November 27, 1978 in the appendix and 1979 in Pasulka's account, and neither note resolves it.",
+        "sourceDocs": [
+          "notes/messengers-of-deception/12-conclusion-epilogue-appendix.md",
+          "notes/american-cosmic/01-introduction.md"
         ]
       }
     ],
