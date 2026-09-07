@@ -23,11 +23,11 @@ $bookMeta = @{
     'sekret-machines-man' = @{ title = 'Sekret Machines 2: Man'; author = 'DeLonge & Levenda'; year = '2018'; shelf = 'reality'; section = 'reality'; bridge = $true }
     'messengers-of-deception' = @{ title = 'Messengers of Deception'; author = 'Jacques Vallee'; year = '1979'; shelf = 'reality'; section = 'reality'; bridge = $true }
     'ufos-the-psychic-solution' = @{ title = 'UFOs: The Psychic Solution'; author = 'Jacques Vallee'; year = '1975'; shelf = 'reality'; section = 'reality'; bridge = $true }
-    'satan' = @{ title = 'Satan'; author = 'ed. Bruno de Jesus-Marie'; year = '1951'; shelf = 'reality'; section = 'reality'; bridge = $true }
+    'satan' = @{ title = 'Satan'; author = 'ed. Bruno de Jesus-Marie'; year = '1951'; edition = 'Sheed & Ward English edition of the 1948 Etudes Carmelitaines volume'; shelf = 'reality'; section = 'reality'; bridge = $true }
     'cometa-report' = @{ title = 'The COMETA Report'; author = 'COMETA (chaired by Denis Letty)'; year = '1999'; shelf = 'reality'; section = 'reality'; bridge = $true }
     'watch-the-skies' = @{ title = 'Watch the Skies!'; author = 'Curtis Peebles'; year = '1994'; shelf = 'reality'; section = 'reality'; bridge = $true }
-    'tibetan-book-of-the-dead' = @{ title = 'The Tibetan Book of the Dead'; author = 'ed. W. Y. Evans-Wentz, trans. Kazi Dawa-Samdup'; year = '1957'; shelf = 'practice'; section = 'mind'; bridge = $true }
-    'egyptian-book-of-the-dead' = @{ title = 'The Ancient Egyptian Book of the Dead'; author = 'trans. E. A. Wallis Budge; intro. Epiphanius Wilson'; year = '2016'; shelf = 'practice'; section = 'mind'; bridge = $true }
+    'tibetan-book-of-the-dead' = @{ title = 'The Tibetan Book of the Dead'; author = 'ed. W. Y. Evans-Wentz, trans. Kazi Dawa-Samdup'; year = '1957'; edition = 'Oxford third edition; first published 1927; the liturgy itself is far older'; shelf = 'practice'; section = 'mind'; bridge = $true }
+    'egyptian-book-of-the-dead' = @{ title = 'The Ancient Egyptian Book of the Dead'; author = 'trans. E. A. Wallis Budge; intro. Epiphanius Wilson'; year = '2016'; edition = 'Wellfleet/Quarto anthology of Budge translations first published 1898 to 1913; the texts are ancient'; shelf = 'practice'; section = 'mind'; bridge = $true }
 }
 
 function Parse-Note([string]$path) {
@@ -72,6 +72,7 @@ foreach ($dir in (Get-ChildItem $notes -Directory | Sort-Object Name)) {
         $books += [ordered]@{
             id = $dir.Name; title = $meta.title; author = $meta.author; year = $meta.year; shelf = $meta.shelf
             section = $meta.section; bridge = [bool]$meta.bridge; demoted = [bool]$meta.demoted
+            edition = if ($meta.edition) { $meta.edition } else { $null }
             docs = $docs
         }
     }
@@ -125,6 +126,13 @@ foreach ($f in (Get-ChildItem $content -Filter 'appendix-*.md' | Sort-Object Nam
     }
 }
 
+# Site-level content: methodology page (markdown) and reading paths (json)
+$methodPath = Join-Path $content 'method.md'
+$method = if (Test-Path $methodPath) { [System.IO.File]::ReadAllText($methodPath) } else { '' }
+$pathsPath = Join-Path $content 'paths.json'
+$paths = @()
+if (Test-Path $pathsPath) { $paths = @([System.IO.File]::ReadAllText($pathsPath) | ConvertFrom-Json) }
+
 $payload = [ordered]@{
     built    = (Get-Date -Format 'yyyy-MM-dd HH:mm')
     books    = $books
@@ -133,6 +141,8 @@ $payload = [ordered]@{
     debates  = $debates
     bridges  = $bridges
     appendix = $appendix
+    method   = $method
+    paths    = $paths
 }
 $json = ConvertTo-Json $payload -Depth 10 -Compress
 $json = $json -replace '</', '<\/'   # keep </script> sequences from closing the data block
