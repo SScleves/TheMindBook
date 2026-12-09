@@ -48,6 +48,16 @@
           "notes/tibetan-book-of-the-dead/06-intro-judgement-and-rebirth.md",
           "notes/tibetan-book-of-the-dead/01-jung-psychological-commentary.md"
         ]
+      },
+      {
+        "book": "initiation-and-its-results",
+        "position": "Steiner does not argue for a model of consciousness; he assumes one and describes how it is supposed to be extended. Human life is passed in three states, \"waking, dreaming sleep, and dreamless deep sleep,\" and training is said to carry awareness into the second and then the third until sleep is no longer a gap, a stage he names \"continuity of consciousness\" and a footnote calls an ideal at the end of a long road. Underneath is a consciousness-first premise stated outright in the last chapter: \"the superphysical was the first, and that out of it everything phenomenal has been evolved.\" The soul is said to stay fully active through sleep, outside the physical body, and the perceiving Ego of the trained student \"no longer dwells in the physical human body at all.\" The only support offered is what an unnamed clairvoyant is said to perceive; the one narrated case, a dream timed to a wrong watch, sits in a passage the archive flags as absent from the German and is itself labelled an illustration, not a proof.",
+        "sourceDocs": [
+          "notes/initiation-and-its-results/04-the-three-states-of-consciousness.md",
+          "notes/initiation-and-its-results/05-the-dissociation-of-human-personality.md",
+          "notes/initiation-and-its-results/03-dream-life.md",
+          "notes/initiation-and-its-results/07-the-second-guardian-of-the-threshold.md"
+        ]
       }
     ],
     "connections": [
@@ -240,6 +250,15 @@
           "notes/tibetan-book-of-the-dead/05-intro-wisdom-and-death-rites.md",
           "notes/tibetan-book-of-the-dead/02-govinda-foreword.md"
         ]
+      },
+      {
+        "book": "initiation-and-its-results",
+        "position": "Steiner's claim is that perception beyond the senses needs organs, and that the organs are built out of conduct: careful thought, truthful speech, suspended judgment and voluntary attention give the \"lotus-flowers\" their form, and an untruth \"kills something\" in one of them whatever the intention. Two parts of the account stand without the clairvoyance. First, three cases of an impression taken in unnoticed and later mistaken for a spontaneous thought, an unexplained aversion or a presentiment (the railway traveller, the hated colour, the unread newspaper), given as the reason attention must become fully voluntary: \"What is seen must be voluntarily seen.\" Second, a rule about what newly opened perception shows first, which is the perceiver: his own impulses appear outside him as mirrored pictures, numbers read backwards, passions as animals attacking. Steiner also limits his own descriptions, saying language is fitted to the phenomenal world and accounts of higher worlds \"partake of the nature of simile and imagery.\" That a misformed organ yields \"a blindness completer than of old\" is his warning; that any such organ exists is assumed, not shown.",
+        "sourceDocs": [
+          "notes/initiation-and-its-results/01-the-astral-centers.md",
+          "notes/initiation-and-its-results/02-the-constitution-of-the-etheric-body.md",
+          "notes/initiation-and-its-results/04-the-three-states-of-consciousness.md"
+        ]
       }
     ],
     "connections": [
@@ -346,6 +365,16 @@
           "notes/tibetan-book-of-the-dead/08-book1-chikhai-clear-light.md",
           "notes/tibetan-book-of-the-dead/02-govinda-foreword.md"
         ]
+      },
+      {
+        "book": "initiation-and-its-results",
+        "position": "Steiner splits the self in two and then takes away what holds the ordinary one together. The everyday self is to be treated as a vehicle (\"I take my body through the door\") for a higher self that is said to be literally born during training and to mature in the physical self \"as the child in the mother's womb.\" The price is the chapter he calls dissociation: thinking, feeling and willing, which normally follow one another by law, come apart, and nothing connects them unless the student does it himself. Done too early, one force runs unchecked, and he says the result does not greatly differ, seen from outside, from that of a madman. The self is then met as an object. The Lesser Guardian of the Threshold is \"the individual's creation,\" a spectral being with a body \"wrought of your noble and your ignoble deeds,\" standing at a threshold built of the student's remaining fear. The remedy is neither recognition nor dissolution but work: the being has to be transformed, over \"an endless procession of lives.\" Steiner insists this is not allegory; the notes record it as his claim about an experience he says is actual.",
+        "sourceDocs": [
+          "notes/initiation-and-its-results/02-the-constitution-of-the-etheric-body.md",
+          "notes/initiation-and-its-results/03-dream-life.md",
+          "notes/initiation-and-its-results/05-the-dissociation-of-human-personality.md",
+          "notes/initiation-and-its-results/06-the-first-guardian-of-the-threshold.md"
+        ]
       }
     ],
     "connections": [
@@ -377,6 +406,16 @@
         "sourceDocs": [
           "notes/my-big-toe/37-cheer-up-things-are-not-as-bleak-as-you.md",
           "notes/zen-motorcycle/26-chapter-25.md"
+        ]
+      },
+      {
+        "from": "initiation-and-its-results",
+        "to": "tibetan-book-of-the-dead",
+        "type": "parallel",
+        "summary": "Both texts put a frightening figure at the border of death and then say it comes from the person meeting it. The Tibetan liturgy calls the Lords of Death the hearer's own hallucinations and makes recognition the whole remedy; Steiner calls the Lesser Guardian the student's own creation and makes its transformation a task spread over many lives. The parallel is bounded: one is a funerary liturgy read to the dead, the other a training manual for the living, they prescribe opposite responses, and neither cites the other. Steiner's own footnote points to a novel, Bulwer Lytton's Zanoni, for an earlier depiction of the Guardian, so the resemblance is not evidence of two independent witnesses.",
+        "sourceDocs": [
+          "notes/initiation-and-its-results/06-the-first-guardian-of-the-threshold.md",
+          "notes/tibetan-book-of-the-dead/11-book2-after-death-world.md"
         ]
       }
     ],
@@ -1192,6 +1231,15 @@
           "notes/egyptian-book-of-the-dead/11-passage-and-the-gates.md",
           "notes/egyptian-book-of-the-dead/04-the-judgment-of-osiris.md",
           "notes/egyptian-book-of-the-dead/03-osiris-judge-of-the-dead.md"
+        ]
+      },
+      {
+        "book": "initiation-and-its-results",
+        "position": "The book ends on a condition, not a vision. A second, luminous Guardian tells the student who has freed himself that he may not enter the highest regions while he has powers left unapplied to the world: \"Hitherto you have but freed yourself, but now can you go forth as a liberator of all your fellows,\" and \"I cannot be blessed where yet there is any one unredeemed!\" To stay for one's own bliss is \"the black path\"; nothing egotism wants is denied on it, and Steiner says the choice is not automatic because that pull is \"the strongest possible.\" The white path's only return is the love of one's fellows. The supporting argument is that the faculties of a higher world can be formed only in this one, so the visible world is given a high value and escape from it is counted as failure: \"The student's task throughout is to search on earth.\" Two cautions from the same notes. The Foreword already restricts the book to readers who will use their powers for others, so the ethic is a condition of entry as much as a conclusion. And the chapter that states it also ranks races and nations as higher and lower stages toward \"pure humanity,\" asserted without evidence.",
+        "sourceDocs": [
+          "notes/initiation-and-its-results/07-the-second-guardian-of-the-threshold.md",
+          "notes/initiation-and-its-results/05-the-dissociation-of-human-personality.md",
+          "notes/initiation-and-its-results/00-foreword.md"
         ]
       }
     ],

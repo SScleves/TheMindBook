@@ -104,6 +104,7 @@ anomalous experience are treated as bridge hubs that belong to both.
 | Sekret Machines 3: War — DeLonge & Levenda | Reality & Physics (bridge) | notes + verification + synthesis done |
 | Practicing the Power of Now — Eckhart Tolle | Mind & Meaning | notes + verification + synthesis done |
 | Zen and the Art of Motorcycle Maintenance — Robert M. Pirsig | Mind & Meaning | notes + verification + synthesis done |
+| Initiation and Its Results — Rudolf Steiner (1909 English edition) | Mind & Meaning (bridge) | notes + verification + synthesis + atlas done; site and agent-kit rebuild pending |
 | Dark Psychology and Manipulation — William Cooper | Appendix (demoted) | notes on disk; kept as a condensed summary |
 
 *Dark Psychology* is a tactics manual rather than an inquiry into mind or reality,

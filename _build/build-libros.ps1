@@ -28,6 +28,7 @@ $bookMeta = @{
     'watch-the-skies' = @{ title = 'Watch the Skies!'; author = 'Curtis Peebles'; year = '1994'; shelf = 'reality'; section = 'reality'; bridge = $true }
     'tibetan-book-of-the-dead' = @{ title = 'The Tibetan Book of the Dead'; author = 'ed. W. Y. Evans-Wentz, trans. Kazi Dawa-Samdup'; year = '1957'; edition = 'Oxford third edition; first published 1927; the liturgy itself is far older'; shelf = 'practice'; section = 'mind'; bridge = $true }
     'egyptian-book-of-the-dead' = @{ title = 'The Ancient Egyptian Book of the Dead'; author = 'trans. E. A. Wallis Budge; intro. Epiphanius Wilson'; year = '2016'; edition = 'Wellfleet/Quarto anthology of Budge translations first published 1898 to 1913; the texts are ancient'; shelf = 'practice'; section = 'mind'; bridge = $true }
+    'initiation-and-its-results' = @{ title = 'Initiation and Its Results'; author = 'Rudolf Steiner'; year = '1909'; edition = 'Rudolf Steiner Archive e-text of the first English edition; translator credited as Clifford Bax on the archive contents page and as Max Gysi on its chapter pages; later the second half of Knowledge of the Higher Worlds and Its Attainment (GA 10)'; shelf = 'practice'; section = 'mind'; bridge = $true }
 }
 
 function Parse-Note([string]$path) {

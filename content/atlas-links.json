@@ -265,7 +265,7 @@
       "id": "where-the-judge-stands",
       "hub": "self-ego",
       "title": "Is the judge inside the person or outside?",
-      "crux": "Three books stage a tribunal over a life and disagree about where it stands, and the disagreement decides the remedy: mastery, recognition, or resistance. What is compared is each book's own answer about the location of the judge, not the shared scenery — a weighing, an accuser, an underworld — which is resemblance and evidence of nothing. The two Books of the Dead answer from inside their own funerary liturgies; the 1951 Satan anthology answers about possession and temptation rather than about death, and it does not answer with one voice.",
+      "crux": "Four books stage a tribunal over a life and disagree about where it stands, and the disagreement decides the remedy: mastery, recognition, or resistance. What is compared is each book's own answer about the location of the judge, not the shared scenery — a weighing, an accuser, an underworld — which is resemblance and evidence of nothing. The two Books of the Dead answer from inside their own funerary liturgies; the 1951 Satan anthology answers about possession and temptation rather than about death, and it does not answer with one voice. Steiner's 1909 training manual answers for the living student, and its Guardian is met before death, not after it.",
       "positions": [
         {
           "book": "egyptian-book-of-the-dead",
@@ -289,6 +289,14 @@
             "notes/satan/02-the-adversary.md",
             "notes/satan/14-aspects-of-possession.md",
             "notes/satan/03-satans-activity-in-this-world.md"
+          ]
+        },
+        {
+          "book": "initiation-and-its-results",
+          "stance": "Inside, then set outside on purpose — the Lesser Guardian is 'the individual's creation,' a body 'wrought of your noble and your ignoble deeds,' but once it has emerged it stands beside the student as 'the visible gauge of your future deeds,' and the unseen powers that used to do the judging withdraw. The remedy is neither mastery by spell nor recognition but transformation of the figure over many lives.",
+          "sourceDocs": [
+            "notes/initiation-and-its-results/06-the-first-guardian-of-the-threshold.md",
+            "notes/initiation-and-its-results/07-the-second-guardian-of-the-threshold.md"
           ]
         }
       ]
